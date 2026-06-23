@@ -10,9 +10,11 @@
 
 ## About Me
 
-I'm a CS student focused on **AI/ML**, **cybersecurity**, and **distributed systems**. I like taking projects from messy prototype to working product — whether that's a neural network, a browser extension, or a 3D game built from scratch.
+I'm a Computer Science student at Ohio University focused on **Artificial Intelligence**, **Cybersecurity**, and **Systems Programming**. I enjoy building projects that combine practical security concepts, machine learning, and algorithm design.
 
-Currently working in IT support at Ohio University's OIT while studying parallel computing, formal languages, and systems programming.
+Currently working in IT Support at Ohio University's OIT while expanding my experience through hands-on projects in phishing detection, security log analysis, reinforcement learning, machine learning, and software development.
+
+I'm always looking for opportunities to learn new technologies, solve challenging problems, and build projects that strengthen my understanding of both software engineering and cybersecurity.
 
 ---
 
@@ -30,13 +32,16 @@ Currently working in IT support at Ohio University's OIT while studying parallel
 
 ## Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🧠 Neural Network Object Detector | Real-time CV app detecting object size, color & damage via live camera | Python, PySide6, Qt |
-| ⚖️ Legal Workflow Automation | Chrome extension that auto-extracts crash report data into LexisNexis | JavaScript, Chrome APIs |
-| 🔍 Code Plagiarism Detector | Tokenizes source files and computes similarity using Winnowing + Jaccard | C, FLEX |
-| 🎮 OfficeNights3D | 3D browser horror game with NPC AI, progressive nights & save system | JavaScript, WebGL |
-| 🌐 Career Center Network | Managed school network with firewall rules, routing & multi-domain integration | Networking |
+| Project                      | What it does                                                                                                                          | Stack                              |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| 🎣 Phishing URL Detector     | Detects phishing websites using heuristic analysis, domain entropy, suspicious keywords, TLD analysis, and risk scoring.              | Python, Cybersecurity              |
+| 📊 Log Analyzer              | Parses authentication and web server logs to identify brute-force attacks, privilege escalation, port scans, and suspicious activity. | Python, Security Analytics         |
+| 🧠 AI Snake Agent            | Reinforcement learning agent trained with Q-Learning to autonomously learn and play Snake through trial-and-error.                    | Python, AI, Reinforcement Learning |
+| 📧 Spam Email Classifier     | Built a Multinomial Naive Bayes classifier from scratch to classify emails as spam or legitimate messages.                            | Python, Machine Learning, NLP      |
+| 🐍 Terminal Snake            | Terminal-based implementation of the classic Snake game featuring score tracking, difficulty scaling, and real-time controls.         | Python, Game Development           |
+| 🔧 Huffman Coding Compressor | Implemented Huffman encoding and decoding using custom MinHeap and tree structures for lossless data compression.                     | C++, Data Structures               |
+| ⚡ External Sort Simulator    | Simulated large-scale external sorting using QuickSort, median-of-three pivot selection, and multiway merge techniques.               | C++, Algorithms                    |
+
 
 ---
 
