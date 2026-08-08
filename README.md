@@ -34,13 +34,13 @@ I'm always looking for opportunities to learn new technologies, solve challengin
 
 | Project                      | What it does                                                                                                                          | Stack                              |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| 🎣 Phishing URL Detector     | Detects phishing websites using heuristic analysis, domain entropy, suspicious keywords, TLD analysis, and risk scoring.              | Python, Cybersecurity              |
-| 📊 Log Analyzer              | Parses authentication and web server logs to identify brute-force attacks, privilege escalation, port scans, and suspicious activity. | Python, Security Analytics         |
-| 🧠 AI Snake Agent            | Reinforcement learning agent trained with Q-Learning to autonomously learn and play Snake through trial-and-error.                    | Python, AI, Reinforcement Learning |
-| 📧 Spam Email Classifier     | Built a Multinomial Naive Bayes classifier from scratch to classify emails as spam or legitimate messages.                            | Python, Machine Learning, NLP      |
-| 🐍 Terminal Snake            | Terminal-based implementation of the classic Snake game featuring score tracking, difficulty scaling, and real-time controls.         | Python, Game Development           |
-| 🔧 Huffman Coding Compressor | Implemented Huffman encoding and decoding using custom MinHeap and tree structures for lossless data compression.                     | C++, Data Structures               |
-| ⚡ External Sort Simulator    | Simulated large-scale external sorting using QuickSort, median-of-three pivot selection, and multiway merge techniques.               | C++, Algorithms                    |
+|  Phishing URL Detector     | Detects phishing websites using heuristic analysis, domain entropy, suspicious keywords, TLD analysis, and risk scoring.              | Python, Cybersecurity              |
+|  Log Analyzer              | Parses authentication and web server logs to identify brute-force attacks, privilege escalation, port scans, and suspicious activity. | Python, Security Analytics         |
+|  AI Snake Agent            | Reinforcement learning agent trained with Q-Learning to autonomously learn and play Snake through trial-and-error.                    | Python, AI, Reinforcement Learning |
+|  Spam Email Classifier     | Built a Multinomial Naive Bayes classifier from scratch to classify emails as spam or legitimate messages.                            | Python, Machine Learning, NLP      |
+|  Terminal Snake            | Terminal-based implementation of the classic Snake game featuring score tracking, difficulty scaling, and real-time controls.         | Python, Game Development           |
+|  Huffman Coding Compressor | Implemented Huffman encoding and decoding using custom MinHeap and tree structures for lossless data compression.                     | C++, Data Structures               |
+|  External Sort Simulator    | Simulated large-scale external sorting using QuickSort, median-of-three pivot selection, and multiway merge techniques.               | C++, Algorithms                    |
 
 
 ---
@@ -56,7 +56,7 @@ I'm always looking for opportunities to learn new technologies, solve challengin
 
 ## Certifications
 
-🏅 CompTIA A+ &nbsp;|&nbsp; 🏅 CompTIA ITF+ &nbsp;|&nbsp; ✅ OSHA Certified
+ CompTIA A+ &nbsp;|&nbsp;  CompTIA ITF+ &nbsp;|&nbsp;  OSHA Certified
 
 ---
 
